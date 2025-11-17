@@ -1,0 +1,2 @@
+Welcome to the repository docs!
+These docs are designed to help someone get familiarize with the setup and guide them through the repository. Feel free to explore the docs to get more insights of the structure as well as any guide to extend the project.
